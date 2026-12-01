@@ -4,10 +4,13 @@ version = "0.1.0"
 edition = "2024"
 default-run = "project-Orvex"
 
+[lib]
+name = "project_orvex"
+
 [[bin]]
 name = "map_editor"
 path = "src/map_editor/main.rs"
 
 [dependencies]
-bevy = "0.18.1"
+bevy = "0.20.1"
 rand = "0.10.4"

@@ -468,3 +468,5 @@ flowchart TD
 - [Фиксированный шаг и отделение представления от симуляции](https://bevy.org/examples/movement/physics-in-fixed-timestep/).
 - [Время жизни буферизованных сообщений](https://docs.rs/bevy/latest/bevy/ecs/message/struct.Messages.html).
 - [Entity: идентификаторы и ограничения устойчивости](https://docs.rs/bevy/latest/bevy/ecs/entity/struct.Entity.html).
+
+Тест

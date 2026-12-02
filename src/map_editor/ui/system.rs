@@ -8,7 +8,7 @@ use bevy::{
     ui_widgets::{Activate, Button, ModalDialog, ModalDialogBarrier, RequestClose, TextInput},
 };
 
-use crate::components::CreateObj;
+use super::{components::CreateObj, entities::SWATCHES};
 
 /// Открывает форму и передаёт обработчику нормализованный RGBA и размер стороны.
 pub fn create_object(
@@ -208,21 +208,7 @@ pub fn create_object(
             });
     }
 
-    let swatches: [[u8; 3]; 12] = [
-        [0, 0, 0],
-        [102, 112, 130],
-        [255, 255, 255],
-        [232, 63, 77],
-        [248, 129, 47],
-        [251, 203, 68],
-        [142, 194, 65],
-        [41, 165, 107],
-        [40, 171, 184],
-        [65, 117, 229],
-        [126, 88, 217],
-        [225, 78, 156],
-    ];
-    for [r, g, b] in swatches {
+    for [r, g, b] in SWATCHES {
         commands
             .spawn((
                 ChildOf(palette),
